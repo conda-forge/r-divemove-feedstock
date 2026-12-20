@@ -3,7 +3,7 @@
 
 package:
   name: r-divemove
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eed99058863194771922eb434e80f045b02ec13ea770d9f84ea467115219e3a1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
